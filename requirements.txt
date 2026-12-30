@@ -1,0 +1,25 @@
+# CPython 3.14.3, Windows 11 (64 Bit)
+# Direkte Abhängigkeiten und lokale Jupyter-Umgebung des dokumentierten Laufs.
+
+# Jupyter
+jupyterlab==4.5.6
+ipykernel==7.2.0
+
+# Datenaufbereitung und Auswertung
+numpy==2.4.4
+pandas==3.0.2
+openpyxl==3.1.5
+tzdata==2026.1
+holidays==0.111
+pvlib==0.16.2
+matplotlib==3.10.8
+scipy==1.17.1
+scikit-learn==1.8.0
+statsmodels==0.15.0
+joblib==1.5.3
+
+# Neuronale Netze und Systeminformationen
+keras==3.16.0
+tensorflow==2.22.1
+h5py==3.15.1
+psutil==7.2.2
