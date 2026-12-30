@@ -1,0 +1,5 @@
+Modell,Ziel,Einheiten,Dropout,Lernrate,Validierungsfehler,Beste Epoche,Rang,Abstand zum besten [%]
+MLP,PV-Erzeugung,256,0.1,0.001,0.0708276629447937,60,1,0.0
+MLP,Verbrauch,256,0.1,0.001,0.20498418807983398,7,7,2.735126200688831
+LSTM,PV-Erzeugung,32,0.1,0.001,0.06671982258558273,15,2,0.35888315088266065
+LSTM,Verbrauch,128,0.1,0.001,0.18674030900001526,1,1,0.0

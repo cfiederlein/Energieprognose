@@ -1,0 +1,29 @@
+Ziel,Modell,Gruppe,Anstieg MAE [%]
+PV-Erzeugung,MLP,Historie,118.84664180223
+PV-Erzeugung,MLP,Strahlung,217.92237214999858
+PV-Erzeugung,MLP,Bewölkung und Wettercode,6.229989355677756
+PV-Erzeugung,MLP,Temperatur und Feuchte,19.32125210809246
+PV-Erzeugung,MLP,Übriges Wetter,1.280708138240505
+PV-Erzeugung,MLP,Kalender,10.363452525142257
+PV-Erzeugung,MLP,Sonnenstand,21.19993917432865
+PV-Erzeugung,LSTM,Historie,30.27000519141294
+PV-Erzeugung,LSTM,Strahlung,291.0978846650141
+PV-Erzeugung,LSTM,Bewölkung und Wettercode,10.50243977783747
+PV-Erzeugung,LSTM,Temperatur und Feuchte,7.541003944932334
+PV-Erzeugung,LSTM,Übriges Wetter,2.2728660497671305
+PV-Erzeugung,LSTM,Kalender,10.976302758957202
+PV-Erzeugung,LSTM,Sonnenstand,51.90183107234736
+Verbrauch,MLP,Historie,59.23650604540749
+Verbrauch,MLP,Strahlung,11.554480291074709
+Verbrauch,MLP,Bewölkung und Wettercode,2.8753893216018733
+Verbrauch,MLP,Temperatur und Feuchte,88.44125139936531
+Verbrauch,MLP,Übriges Wetter,0.37872637585278923
+Verbrauch,MLP,Kalender,1.632206980597073
+Verbrauch,MLP,Sonnenstand,10.344824687668396
+Verbrauch,LSTM,Historie,21.979268866588697
+Verbrauch,LSTM,Strahlung,11.51761070404973
+Verbrauch,LSTM,Bewölkung und Wettercode,2.771922554810269
+Verbrauch,LSTM,Temperatur und Feuchte,99.68803735547044
+Verbrauch,LSTM,Übriges Wetter,0.4221224001386359
+Verbrauch,LSTM,Kalender,12.851384623732365
+Verbrauch,LSTM,Sonnenstand,11.928143577545637

@@ -1,0 +1,7 @@
+Modell,Ziel,Beste Epoche (Mittel),Minimum,Maximum,Parameter
+MLP,PV-Erzeugung,72.6,50,85,232856
+MLP,Verbrauch,17.2,6,25,232856
+LSTM,PV-Erzeugung,17.4,13,24,12321
+LSTM,Verbrauch,1.4,1,2,153729
+GRU,PV-Erzeugung,33.6,25,42,9569
+GRU,Verbrauch,2.0,2,2,118145

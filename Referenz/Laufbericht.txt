@@ -1,0 +1,31 @@
+Modellierung ab 2026-12-30T12:10:51+01:00
+Ordner: Ergebnisse
+System: Windows 11, Python 3.14.3
+CPU: Intel(R) Core(TM) i7-9700F CPU @ 3.00GHz, logische Prozessoren: 8, nutzbarer System-RAM: 15.9 GiB
+Keras-Backend: tensorflow
+Erkannte Geräte: /physical_device:CPU:0
+keras 3.16.0, numpy 2.4.4, pandas 3.0.2, pvlib 0.16.2, scikit-learn 1.8.0, statsmodels 0.15.0
+TensorFlow 2.22.1
+Notebook 1 bis zum Datenexport: 32.8 s
+Notebook 2 bis zur Zusammenfassung: 11132.0 s (3.09 h)
+160 Keras-Trainingsaufrufe einschließlich Validierung: 2.91 h
+Die Keras-Zeiten sind in der Gesamtlaufzeit von Notebook 2 enthalten.
+Ridge und GBM sind nur in der Gesamtlaufzeit enthalten.
+                           Läufe  Summe_s  Median_s
+Gruppe        Satz Modell                          
+Rastersuche   M    LSTM       12   1534.1     113.0
+                   MLP        24    351.9      11.2
+              PE   LSTM       12   1695.2     135.0
+                   MLP        24    419.0      15.7
+final         K    LSTM        6    746.6     132.3
+                   MLP         6     43.5       7.6
+              M    GRU        10   1714.9     169.0
+                   LSTM       10   1170.2     126.9
+                   MLP        10    189.0      16.0
+              P    LSTM        6    697.3     119.7
+                   MLP        10    176.2      15.9
+              PE   GRU         6    745.0     122.9
+                   LSTM        6    709.2     117.2
+                   MLP        10    155.7      16.5
+ohne_historie M    MLP         6     84.0      12.9
+sperrzone     PE   MLP         2     28.2      14.1
